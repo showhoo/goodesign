@@ -98,3 +98,15 @@ Questions about the product, or about this page: [hello@goodesign.io](mailto:hel
 ---
 
 © Goodesign. All rights reserved. The text of this page and its translations may not be reproduced or redistributed without permission; linking to it is always fine.
+
+## Maintainer
+
+<p>
+  <a href="https://tiwa.si/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tiwa.si/assets/brand/badge-maintained-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://tiwa.si/assets/brand/badge-maintained-light.svg">
+      <img alt="Maintained by tiwa.si" src="https://tiwa.si/assets/brand/badge-maintained-dark.svg" height="28">
+    </picture>
+  </a>
+</p>
